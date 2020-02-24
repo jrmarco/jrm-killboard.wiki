@@ -81,13 +81,12 @@ EVE Online and the EVE logo are registered trademarks of CCP hf. EVE Online and 
 JRMKillboard and his creator ( jrmarco ) is not responsible for any damage arising the use of this Wordpress plugin nor any limitation/block/ban/interruption of service of your Eve Developer Application caused by the use of it 
 
 ## Screenshots
-![Admin: Killboard](https://ps.w.org/jrm-killboard/assets/screenshot-1.png)
-![Admin: Settings page](https://ps.w.org/jrm-killboard/assets/screenshot-2.png)
-![Admin: Graphics page](https://ps.w.org/jrm-killboard/assets/screenshot-3.png)
-![Public: Killboard page](https://ps.w.org/jrm-killboard/assets/screenshot-4.png)
-![General settings detail](https://ps.w.org/jrm-killboard/assets/screenshot-5.png)
-![Graphics settings detail](https://ps.w.org/jrm-killboard/assets/screenshot-6.png)
-![ESI Sync detail](https://ps.w.org/jrm-killboard/assets/screenshot-7.png)
-![Stats](https://ps.w.org/jrm-killboard/assets/screenshot-8.png)
-![Logs](https://ps.w.org/jrm-killboard/assets/screenshot-9.png)
-![Price calculation and manual price set](https://ps.w.org/jrm-killboard/assets/screenshot-10.png)
+![Admin: Killboard](https://ps.w.org/jrm-killboard/assets/screenshot-1.png?rev=2249320)
+![Admin: Settings page](https://ps.w.org/jrm-killboard/assets/screenshot-2.png?rev=2249320)
+![Admin: Graphics page](https://ps.w.org/jrm-killboard/assets/screenshot-3.png?rev=2249320)
+![Admin: Graphics page, colors](https://ps.w.org/jrm-killboard/assets/screenshot-4.png?rev=2249320)
+![Public: Killboard page](https://ps.w.org/jrm-killboard/assets/screenshot-5.png?rev=2249320)
+![Public: Inspect items list](https://ps.w.org/jrm-killboard/assets/screenshot-6.png?rev=2249320)
+![Stats](https://ps.w.org/jrm-killboard/assets/screenshot-7.png?rev=2249320)
+![Logs](https://ps.w.org/jrm-killboard/assets/screenshot-8.png?rev=2249320)
+![Manual price set](https://ps.w.org/jrm-killboard/assets/screenshot-9.png?rev=2249320)
