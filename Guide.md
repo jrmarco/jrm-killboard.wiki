@@ -41,6 +41,12 @@ Colors section:
 * Header,table header and footer settings -> background color : background color of main frontend page header,table header and footer. Field accept HTML color value ( textual or hexadecimal ). Sample : _red_ OR _#008000_ OR _cyan_. You can have a preview moving out your focus from the field
 * Header,table header and footer settings -> text color : same as previous settings, but related to text color
 
+## Admin: Items
+From this page you can check and updated synchronized items:
+* Each item has :name, current price, source of price and synchronized time
+* It's possible to synchronized all the items price via the ESI endpoint
+* It's possible to manually edit price of the item, double clicking on the price and insert new value
+
 ## Killmails
 First of all, if you don't know what Killmails are, [read this](https://wiki.eveuniversity.org/Killmail). Killmails can be synced manually or automatically via an ESI Application. We will now dive into the "How-To" on both scenario:
 
